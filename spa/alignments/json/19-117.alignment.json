@@ -1,0 +1,223 @@
+{
+  "format": "alignment",
+  "version": "0.4",
+  "groups": [
+    {
+      "type": "translation",
+      "meta": {
+        "creator": "Mission Mutual",
+        "conformsTo": "0.4",
+        "llm": {
+          "provider": "gloo",
+          "model": "gloo-deepseek-v4-pro",
+          "reasoning_effort": "high"
+        },
+        "retry_llm": {
+          "provider": "gloo",
+          "model": "gloo-deepseek-v4-pro",
+          "reasoning_effort": "high"
+        },
+        "nonEquivalent": {
+          "source": [
+            "191170010021|אֶת"
+          ],
+          "target": [
+            "19117001002|á",
+            "19117002014|es"
+          ]
+        }
+      },
+      "documents": [
+        {
+          "scheme": "BCVWP|token-string",
+          "docid": "WLCM"
+        },
+        {
+          "scheme": "BCVWP|token-string",
+          "docid": "RV09"
+        }
+      ],
+      "roles": [
+        "source",
+        "target"
+      ],
+      "records": [
+        {
+          "source": [
+            "191170010011|הַלְלוּ"
+          ],
+          "target": [
+            "19117001001|ALABAD"
+          ]
+        },
+        {
+          "source": [
+            "191170010031|יְהוָה"
+          ],
+          "target": [
+            "19117001003|Jehová"
+          ]
+        },
+        {
+          "source": [
+            "191170010041|כָּל"
+          ],
+          "target": [
+            "19117001006|todas"
+          ]
+        },
+        {
+          "source": [
+            "191170010051|גּוֹיִם"
+          ],
+          "target": [
+            "19117001005|naciones"
+          ]
+        },
+        {
+          "source": [
+            "191170010061|שַׁבְּחוּ",
+            "191170010062|הוּ"
+          ],
+          "target": [
+            "19117001011|alabadle"
+          ]
+        },
+        {
+          "source": [
+            "191170010071|כָּל"
+          ],
+          "target": [
+            "19117001009|todos"
+          ]
+        },
+        {
+          "source": [
+            "191170010082|אֻמִּים",
+            "191170010081|הָ"
+          ],
+          "target": [
+            "19117001008|pueblos"
+          ],
+          "meta": {
+            "secondary": {
+              "source": [
+                "191170010081|הָ"
+              ]
+            }
+          }
+        },
+        {
+          "source": [
+            "191170020011|כִּי"
+          ],
+          "target": [
+            "19117002001|Porque"
+          ]
+        },
+        {
+          "source": [
+            "191170020021|גָבַר"
+          ],
+          "target": [
+            "19117002002|ha",
+            "19117002003|engrandecido"
+          ],
+          "meta": {
+            "secondary": {
+              "target": [
+                "19117002002|ha"
+              ]
+            }
+          }
+        },
+        {
+          "source": [
+            "191170020031|עָלֵי"
+          ],
+          "target": [
+            "19117002004|sobre"
+          ]
+        },
+        {
+          "source": [
+            "191170020032|נוּ"
+          ],
+          "target": [
+            "19117002005|nosotros"
+          ]
+        },
+        {
+          "source": [
+            "191170020041|חַסְדּ"
+          ],
+          "target": [
+            "19117002007|misericordia"
+          ]
+        },
+        {
+          "source": [
+            "191170020042|וֹ"
+          ],
+          "target": [
+            "19117002006|su"
+          ]
+        },
+        {
+          "source": [
+            "191170020052|אֱמֶת"
+          ],
+          "target": [
+            "19117002011|verdad",
+            "19117002010|la",
+            "19117002012|de"
+          ],
+          "meta": {
+            "secondary": {
+              "target": [
+                "19117002010|la",
+                "19117002012|de"
+              ]
+            }
+          }
+        },
+        {
+          "source": [
+            "191170020061|יְהוָה"
+          ],
+          "target": [
+            "19117002013|Jehová"
+          ]
+        },
+        {
+          "source": [
+            "191170020071|לְ"
+          ],
+          "target": [
+            "19117002015|para"
+          ]
+        },
+        {
+          "source": [
+            "191170020072|עוֹלָם"
+          ],
+          "target": [
+            "19117002016|siempre"
+          ]
+        },
+        {
+          "source": [
+            "191170020081|הַלְלוּ",
+            "191170020091|יָהּ"
+          ],
+          "target": [
+            "19117002018|Aleluya"
+          ],
+          "meta": {
+            "is_idiom": true
+          }
+        }
+      ]
+    }
+  ]
+}
